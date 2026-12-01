@@ -1,37 +1,39 @@
 {
   "version": 1,
   "login": "mel0k1",
-  "seed": "#4285F4",
-  "seedFromAvatar": true,
+  "seed": "#5564EA",
+  "seedFromAvatar": false,
   "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
     "socials",
-    "about",
-    "stack",
-    "projects",
     "stats",
     "streak",
     "wave",
+    "about",
+    "stack",
+    "projects",
     "buttons"
   ],
-  "hidden": [],
+  "hidden": [
+    "about",
+    "stack",
+    "projects",
+    "buttons",
+    "socials"
+  ],
   "hero": {
-    "greeting": "Hi, I'm",
+    "greeting": "Hello",
     "name": "",
-    "subtitle": "I build interfaces and small useful tools.",
+    "subtitle": "making small tools",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "cookie",
     "chips": [
       {
-        "icon": "location_on",
-        "label": "Earth"
-      },
-      {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "C · Rust"
       }
     ]
   },
@@ -59,12 +61,12 @@
         "title": "Main",
         "items": [
           {
-            "icon": "brand:rust",
-            "label": "Rust"
+            "icon": "brand:typescript",
+            "label": "TypeScript"
           },
           {
-            "icon": "brand:cplusplus",
-            "label": "C++"
+            "icon": "brand:react",
+            "label": "React"
           },
           {
             "icon": "brand:python",
@@ -80,8 +82,8 @@
             "label": "Git"
           },
           {
-            "icon": "brand:github",
-            "label": "GitHub"
+            "icon": "brand:figma",
+            "label": "Figma"
           },
           {
             "icon": "brand:githubactions",
