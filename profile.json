@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "mel0k1",
-  "seed": "#5564EA",
-  "seedFromAvatar": false,
-  "scheme": "tonalSpot",
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
+  "scheme": "monochrome",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -17,10 +17,7 @@
     "wave",
     "buttons"
   ],
-  "hidden": [
-    "about",
-    "socials"
-  ],
+  "hidden": [],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "",
