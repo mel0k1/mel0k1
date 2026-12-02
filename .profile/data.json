@@ -1,13 +1,13 @@
 {
- "key": "f3365e2b",
+ "key": "990aa400",
  "stars": 12,
- "contributions": 3067,
- "repos": 63,
+ "contributions": 3066,
+ "repos": 62,
  "followers": 1,
  "languages": [
   [
    "C",
-   122524991
+   122520996
   ],
   [
    "Java",
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   58296072
+   58083190
   ],
   [
    "C++",
@@ -116,17 +116,17 @@
     "today": false
    },
    {
-    "c": 17,
+    "c": 11,
     "day": 30,
     "today": false
    },
    {
-    "c": 16,
+    "c": 13,
     "day": 1,
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 2,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 13,
+  "current": 14,
   "longest": 48
  },
  "pins": [
@@ -388,25 +388,6 @@
     "protocol",
     "rust",
     "udp"
-   ]
-  },
-  {
-   "name": "somnus",
-   "url": "https://github.com/mel0k1/somnus",
-   "text": "Somnus — экспериментальная лаборатория факторизации: Rust + OpenCL + ratatui",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": [
-    "ecm",
-    "factorization",
-    "gpu-computing",
-    "number-theory",
-    "opencl",
-    "pollard-rho",
-    "ratatui",
-    "rust",
-    "tui"
    ]
   },
   {
