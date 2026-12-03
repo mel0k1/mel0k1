@@ -1,13 +1,13 @@
 {
- "key": "990aa400",
+ "key": "10164deb",
  "stars": 12,
- "contributions": 3066,
- "repos": 62,
+ "contributions": 3123,
+ "repos": 64,
  "followers": 1,
  "languages": [
   [
    "C",
-   122520996
+   122516354
   ],
   [
    "Java",
@@ -15,11 +15,11 @@
   ],
   [
    "Rust",
-   58083190
+   58558136
   ],
   [
    "C++",
-   56925683
+   56899493
   ],
   [
    "C#",
@@ -126,17 +126,21 @@
     "today": false
    },
    {
-    "c": 8,
+    "c": 35,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 30,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 14,
+  "current": 15,
   "longest": 48
  },
  "pins": [
@@ -373,6 +377,37 @@
    "stars": 1,
    "language": "Standard ML",
    "topics": []
+  },
+  {
+   "name": "facilis",
+   "url": "https://github.com/mel0k1/facilis",
+   "text": "facilis — простая ОС на Rust: framekernel-ядро simplex по мотивам Asterinas",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "framekernel",
+    "kernel",
+    "os",
+    "rust"
+   ]
+  },
+  {
+   "name": "Resolvo",
+   "url": "https://github.com/mel0k1/Resolvo",
+   "text": "Disassembler, decompiler and deobfuscator for x86-64 binaries, in one CLI, zero dependencies",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "decompiler",
+    "deobfuscator",
+    "disassembler",
+    "reverse-engineering",
+    "rust",
+    "static-analysis",
+    "x86-64"
+   ]
   },
   {
    "name": "winw",
