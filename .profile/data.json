@@ -1,5 +1,5 @@
 {
- "key": "2445cb4c",
+ "key": "fc7fe01f",
  "stars": 12,
  "contributions": 3228,
  "repos": 64,
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   59001552
+   59005812
   ],
   [
    "C++",
@@ -23,7 +23,7 @@
   ],
   [
    "C#",
-   18313518
+   18315195
   ],
   [
    "Python",
@@ -113,9 +113,13 @@
    {
     "c": 59,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
