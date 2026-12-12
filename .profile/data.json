@@ -1,8 +1,8 @@
 {
- "key": "ecaf8207",
- "stars": 12,
- "contributions": 3278,
- "repos": 64,
+ "key": "924fe732",
+ "stars": 13,
+ "contributions": 3305,
+ "repos": 65,
  "followers": 1,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   59060541
+   59145729
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   9468185
+   9467755
   ],
   [
    "TypeScript",
@@ -141,14 +141,14 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 27,
     "day": 12,
     "today": true
    }
   ]
  ],
  "streak": {
-  "current": 23,
+  "current": 24,
   "longest": 48
  },
  "pins": [
@@ -256,6 +256,20 @@
     "pthreads",
     "stdio",
     "fdlibm"
+   ]
+  },
+  {
+   "name": "facilis",
+   "url": "https://github.com/mel0k1/facilis",
+   "text": "facilis — простая ОС на Rust: framekernel-ядро simplex по мотивам Asterinas",
+   "fork": false,
+   "stars": 1,
+   "language": "Rust",
+   "topics": [
+    "framekernel",
+    "kernel",
+    "os",
+    "rust"
    ]
   },
   {
@@ -387,23 +401,25 @@
    "topics": []
   },
   {
-   "name": "facilis",
-   "url": "https://github.com/mel0k1/facilis",
-   "text": "facilis — простая ОС на Rust: framekernel-ядро simplex по мотивам Asterinas",
+   "name": "ruscraft",
+   "url": "https://github.com/mel0k1/ruscraft",
+   "text": "Воксельная песочница в духе Minecraft, написанная на Rust и Bevy",
    "fork": false,
    "stars": 0,
    "language": "Rust",
    "topics": [
-    "framekernel",
-    "kernel",
-    "os",
-    "rust"
+    "bevy",
+    "game",
+    "minecraft",
+    "rust",
+    "sandbox",
+    "voxel"
    ]
   },
   {
    "name": "Resolvo",
    "url": "https://github.com/mel0k1/Resolvo",
-   "text": "Disassembler, decompiler and deobfuscator for x86-64 binaries, in one CLI, zero dependencies",
+   "text": "Disassembler, decompiler and deobfuscator for x86-64 binaries in one CLI — few dependencies, optional unicorn-engine emulation",
    "fork": false,
    "stars": 0,
    "language": "Rust",
