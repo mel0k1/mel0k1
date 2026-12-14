@@ -1,8 +1,8 @@
 {
- "key": "9308837e",
+ "key": "281e8301",
  "stars": 14,
- "contributions": 3320,
- "repos": 64,
+ "contributions": 3334,
+ "repos": 65,
  "followers": 1,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   59091250
+   59267640
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   9467755
+   9471434
   ],
   [
    "TypeScript",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 10,
+    "c": 24,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -375,6 +379,22 @@
    "stars": 1,
    "language": "Standard ML",
    "topics": []
+  },
+  {
+   "name": "desav",
+   "url": "https://github.com/mel0k1/desav",
+   "text": "Single-player MOBA prototype in the spirit of Dota 2 and LoL, built with Rust and Bevy",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": [
+    "bevy",
+    "dota",
+    "ecs",
+    "gamedev",
+    "moba",
+    "rust"
+   ]
   },
   {
    "name": "Resolvo",
