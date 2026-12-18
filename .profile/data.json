@@ -1,13 +1,13 @@
 {
- "key": "4e4b48e3",
+ "key": "58a6067",
  "stars": 14,
- "contributions": 3593,
- "repos": 65,
+ "contributions": 3615,
+ "repos": 66,
  "followers": 1,
  "languages": [
   [
    "C",
-   122926349
+   123129224
   ],
   [
    "Java",
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   61980549
+   61988670
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   9675145
+   9704530
   ],
   [
    "TypeScript",
@@ -131,12 +131,12 @@
     "today": false
    },
    {
-    "c": 78,
+    "c": 80,
     "day": 17,
     "today": false
    },
    {
-    "c": 0,
+    "c": 20,
     "day": 18,
     "today": true
    },
@@ -144,7 +144,7 @@
   ]
  ],
  "streak": {
-  "current": 29,
+  "current": 30,
   "longest": 48
  },
  "pins": [
@@ -395,6 +395,26 @@
    "stars": 1,
    "language": "Standard ML",
    "topics": []
+  },
+  {
+   "name": "devoslop-skill",
+   "url": "https://github.com/mel0k1/devoslop-skill",
+   "text": "One skill instead of several: frontend quality, text humanization, code guard, terse answers. Internal router.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-slop",
+    "ai-tools",
+    "claude",
+    "claude-code",
+    "claude-skills",
+    "code-audit",
+    "code-review"
+   ]
   },
   {
    "name": "silex",
@@ -797,7 +817,7 @@
   {
    "name": "mandela",
    "url": "https://github.com/mel0k1/mandela",
-   "text": "A systems programming language with Python-like syntax, C++-level power and rustc-grade strictness. The compiler is written in Mandela itself.",
+   "text": "A compiled systems programming language with strict static typing, arenas, threads and an FFI. The compiler is written in Mandela itself.",
    "fork": false,
    "stars": 0,
    "language": "Python",
