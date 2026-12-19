@@ -1,7 +1,7 @@
 {
- "key": "37c42d37",
+ "key": "c01a5ffe",
  "stars": 14,
- "contributions": 3695,
+ "contributions": 3783,
  "repos": 67,
  "followers": 1,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   61138403
+   61237366
   ],
   [
    "C++",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   9737475
+   9745706
   ],
   [
    "TypeScript",
@@ -121,27 +121,27 @@
     "today": false
    },
    {
-    "c": 48,
+    "c": 67,
     "day": 15,
     "today": false
    },
    {
-    "c": 105,
+    "c": 125,
     "day": 16,
     "today": false
    },
    {
-    "c": 80,
+    "c": 96,
     "day": 17,
     "today": false
    },
    {
-    "c": 82,
+    "c": 86,
     "day": 18,
     "today": false
    },
    {
-    "c": 18,
+    "c": 47,
     "day": 19,
     "today": true
    }
@@ -389,15 +389,15 @@
    "language": "Rust",
    "topics": [
     "aarch64",
-    "containers",
     "framekernel",
     "hybrid-kernel",
     "kernel",
     "linux-abi",
-    "linux-compatible",
     "memory-safety",
     "microkernel",
-    "nivis"
+    "nivis",
+    "no-std",
+    "operating-system"
    ]
   },
   {
