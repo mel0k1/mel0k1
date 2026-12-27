@@ -1,7 +1,7 @@
 {
- "key": "60aad996",
+ "key": "75a525b8",
  "stars": 14,
- "contributions": 4159,
+ "contributions": 4164,
  "repos": 70,
  "followers": 1,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   62322930
+   62379851
   ],
   [
    "C++",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 67,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 8,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 5,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 18,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 32,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 15,
@@ -141,14 +104,27 @@
     "today": false
    },
    {
-    "c": 51,
+    "c": 55,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 38,
+  "current": 39,
   "longest": 48
  },
  "pins": [
