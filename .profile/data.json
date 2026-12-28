@@ -1,7 +1,7 @@
 {
- "key": "273e471f",
+ "key": "7bf690b9",
  "stars": 14,
- "contributions": 4203,
+ "contributions": 4222,
  "repos": 71,
  "followers": 1,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   62505911
+   62547515
   ],
   [
    "C++",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 40,
+    "c": 59,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
