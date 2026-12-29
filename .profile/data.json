@@ -1,13 +1,13 @@
 {
- "key": "c5b0626d",
+ "key": "2b86e9ad",
  "stars": 15,
- "contributions": 4390,
+ "contributions": 4423,
  "repos": 72,
  "followers": 1,
  "languages": [
   [
    "C",
-   122942947
+   124278896
   ],
   [
    "Java",
@@ -15,11 +15,11 @@
   ],
   [
    "Rust",
-   62441378
+   62450191
   ],
   [
    "C++",
-   56945000
+   56958500
   ],
   [
    "C#",
@@ -27,7 +27,7 @@
   ],
   [
    "Python",
-   10013202
+   10073925
   ],
   [
    "TypeScript",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 115,
+    "c": 148,
     "day": 29,
     "today": true
    },
@@ -186,7 +186,7 @@
    "text": "A compiled systems programming language with strict static typing, arenas, threads and an FFI. The compiler is written in Mandela itself.",
    "fork": false,
    "stars": 1,
-   "language": "Python",
+   "language": "C",
    "topics": [
     "compiler",
     "interpreter",
@@ -270,7 +270,7 @@
    "text": "A compiled systems programming language with strict static typing, arenas, threads and an FFI. The compiler is written in Mandela itself.",
    "fork": false,
    "stars": 1,
-   "language": "Python",
+   "language": "C",
    "topics": [
     "compiler",
     "interpreter",
