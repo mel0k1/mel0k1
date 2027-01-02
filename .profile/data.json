@@ -1,13 +1,13 @@
 {
- "key": "9c69a85f",
+ "key": "9b2a0771",
  "stars": 15,
- "contributions": 4745,
+ "contributions": 4807,
  "repos": 73,
  "followers": 1,
  "languages": [
   [
    "C",
-   124278896
+   124280115
   ],
   [
    "Java",
@@ -15,7 +15,7 @@
   ],
   [
    "Rust",
-   62818683
+   62834436
   ],
   [
    "C++",
@@ -138,13 +138,17 @@
    {
     "c": 92,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 62,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 44,
+  "current": 45,
   "longest": 48
  },
  "pins": [
